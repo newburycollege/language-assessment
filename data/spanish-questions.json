@@ -1,0 +1,876 @@
+[
+  {
+    "level": "A1",
+    "prompt": "Hola, me ___ Ana.",
+    "options": [
+      "llamo",
+      "llama",
+      "llamas",
+      "llamando"
+    ],
+    "answer": "llamo",
+    "explanation": "“Me llamo” means “my name is” or literally “I call myself.”"
+  },
+  {
+    "level": "A1",
+    "prompt": "¿Dónde ___ el baño?",
+    "options": [
+      "está",
+      "es",
+      "hay",
+      "son"
+    ],
+    "answer": "está",
+    "explanation": "Use “estar” for the location of a specific place or object."
+  },
+  {
+    "level": "A1",
+    "prompt": "Mi hermano ___ veinte años.",
+    "options": [
+      "tiene",
+      "es",
+      "está",
+      "hace"
+    ],
+    "answer": "tiene",
+    "explanation": "Spanish expresses age with “tener”: “tiene veinte años.”"
+  },
+  {
+    "level": "A1",
+    "prompt": "Nosotros ___ en Londres.",
+    "options": [
+      "vivimos",
+      "vive",
+      "vivo",
+      "vivís"
+    ],
+    "answer": "vivimos",
+    "explanation": "“Nosotros” takes the first-person plural form “vivimos.”"
+  },
+  {
+    "level": "A1",
+    "context": "Estás pidiendo una bebida en una cafetería.",
+    "prompt": "Quiero ___ café, por favor.",
+    "options": [
+      "un",
+      "una",
+      "unos",
+      "el de"
+    ],
+    "answer": "un",
+    "explanation": "“Café” is masculine singular, so “un café” is correct when ordering one coffee."
+  },
+  {
+    "level": "A1",
+    "prompt": "Which answer correctly responds to “¿Qué hora es?”",
+    "options": [
+      "Son las tres.",
+      "Tengo tres años.",
+      "Es martes.",
+      "Hay tres personas."
+    ],
+    "answer": "Son las tres.",
+    "explanation": "“¿Qué hora es?” asks the time; “Son las tres” means “It is three o’clock.”"
+  },
+  {
+    "level": "A1",
+    "prompt": "Nosotros ___ dos perros.",
+    "options": [
+      "tenemos",
+      "tiene",
+      "tengo",
+      "tenéis"
+    ],
+    "answer": "tenemos",
+    "explanation": "The “nosotros” form of “tener” is “tenemos.”"
+  },
+  {
+    "level": "A1",
+    "prompt": "La mesa ___ en la cocina.",
+    "options": [
+      "está",
+      "es",
+      "hay",
+      "son"
+    ],
+    "answer": "está",
+    "explanation": "Use “estar” to say where a specific object is located."
+  },
+  {
+    "level": "A1",
+    "prompt": "¿Cómo ___ usted?",
+    "options": [
+      "se llama",
+      "te llamas",
+      "me llamo",
+      "llaman"
+    ],
+    "answer": "se llama",
+    "explanation": "The formal question is “¿Cómo se llama usted?”"
+  },
+  {
+    "level": "A1",
+    "prompt": "Ella ___ profesora.",
+    "options": [
+      "es",
+      "está",
+      "tiene",
+      "hay"
+    ],
+    "answer": "es",
+    "explanation": "Use “ser” for a person’s profession."
+  },
+  {
+    "level": "A1",
+    "prompt": "Los lunes yo ___ español.",
+    "options": [
+      "estudio",
+      "estudia",
+      "estudiamos",
+      "estudié"
+    ],
+    "answer": "estudio",
+    "explanation": "“Yo” takes the first-person singular form “estudio.”"
+  },
+  {
+    "level": "A1",
+    "context": "Quieres fruta para hacer una tarta.",
+    "prompt": "Necesito comprar ___ manzanas.",
+    "options": [
+      "unas",
+      "un",
+      "una",
+      "unos"
+    ],
+    "answer": "unas",
+    "explanation": "“Manzanas” is feminine plural, so “unas” agrees with it."
+  },
+  {
+    "level": "A1",
+    "prompt": "What is the opposite of “grande”?",
+    "options": [
+      "pequeño",
+      "caro",
+      "largo",
+      "nuevo"
+    ],
+    "answer": "pequeño",
+    "explanation": "“Pequeño” means “small,” the opposite of “grande.”"
+  },
+  {
+    "level": "A1",
+    "prompt": "Which sentence means “I do not understand”?",
+    "options": [
+      "No entiendo.",
+      "No hablo.",
+      "No recuerdo.",
+      "No tengo."
+    ],
+    "answer": "No entiendo.",
+    "explanation": "“No entiendo” means “I do not understand.”"
+  },
+  {
+    "level": "A1",
+    "prompt": "¿De dónde ___ tú?",
+    "options": [
+      "eres",
+      "estás",
+      "tienes",
+      "hay"
+    ],
+    "answer": "eres",
+    "explanation": "Use “ser” to ask where someone is from: “¿De dónde eres?”"
+  },
+  {
+    "level": "A1",
+    "prompt": "A María le ___ la música.",
+    "options": [
+      "gusta",
+      "gustan",
+      "gusto",
+      "gustas"
+    ],
+    "answer": "gusta",
+    "explanation": "“La música” is singular, so the verb is “gusta.”"
+  },
+  {
+    "level": "A1",
+    "prompt": "Hoy ___ mucho calor.",
+    "options": [
+      "hace",
+      "es",
+      "está",
+      "tiene"
+    ],
+    "answer": "hace",
+    "explanation": "Weather expressions use “hacer”: “Hace mucho calor.”"
+  },
+  {
+    "level": "A1",
+    "prompt": "Mañana voy ___ Madrid.",
+    "options": [
+      "a",
+      "en",
+      "de",
+      "por"
+    ],
+    "answer": "a",
+    "explanation": "Movement toward a destination uses “ir a.”"
+  },
+  {
+    "level": "A2",
+    "prompt": "El sábado pasado yo ___ al cine y vi una película.",
+    "options": [
+      "fui",
+      "fue",
+      "fuiste",
+      "fuimos"
+    ],
+    "answer": "fui",
+    "explanation": "The first-person singular preterite of “ir” is “fui”; the completed action is followed by “vi una película.”"
+  },
+  {
+    "level": "A2",
+    "prompt": "Vivo aquí ___ 2022.",
+    "options": [
+      "desde",
+      "por",
+      "hasta",
+      "durante"
+    ],
+    "answer": "desde",
+    "explanation": "“Desde” introduces the point in time when something began."
+  },
+  {
+    "level": "A2",
+    "prompt": "Tienes que ___ temprano mañana.",
+    "options": [
+      "levantarte",
+      "te levantas",
+      "levantando",
+      "levantaste"
+    ],
+    "answer": "levantarte",
+    "explanation": "After “tener que,” use the infinitive; the reflexive pronoun attaches to it."
+  },
+  {
+    "level": "A2",
+    "prompt": "Cuando era niño, ___ al fútbol todos los sábados.",
+    "options": [
+      "jugaba",
+      "jugué",
+      "jugaré",
+      "he jugado"
+    ],
+    "answer": "jugaba",
+    "explanation": "The imperfect describes a repeated or habitual past action."
+  },
+  {
+    "level": "A2",
+    "prompt": "¿Me puedes decir ___ está la estación?",
+    "options": [
+      "dónde",
+      "qué",
+      "cuándo",
+      "cuál"
+    ],
+    "answer": "dónde",
+    "explanation": "“Dónde” asks about location, including in an indirect question."
+  },
+  {
+    "level": "A2",
+    "prompt": "___ no he terminado de preparar la maleta.",
+    "options": [
+      "Todavía",
+      "Ya",
+      "Siempre",
+      "También"
+    ],
+    "answer": "Todavía",
+    "explanation": "“Todavía no” means “not yet” and fits an unfinished action."
+  },
+  {
+    "level": "A2",
+    "prompt": "Acabo de ___ una mesa para esta noche.",
+    "options": [
+      "reservar",
+      "reservo",
+      "reservé",
+      "reservando"
+    ],
+    "answer": "reservar",
+    "explanation": "“Acabar de + infinitive” means to have just done something."
+  },
+  {
+    "level": "A2",
+    "prompt": "El tren sale ___ las ocho.",
+    "options": [
+      "a",
+      "de",
+      "en",
+      "por"
+    ],
+    "answer": "a",
+    "explanation": "Clock times normally follow the preposition “a”: “a las ocho.”"
+  },
+  {
+    "level": "A2",
+    "prompt": "Mi casa es más pequeña ___ la tuya.",
+    "options": [
+      "que",
+      "de",
+      "como",
+      "desde"
+    ],
+    "answer": "que",
+    "explanation": "Comparatives with “más” use “que”: “más pequeña que.”"
+  },
+  {
+    "level": "A2",
+    "prompt": "¿Has visto mis llaves? No, no ___ he visto.",
+    "options": [
+      "las",
+      "los",
+      "le",
+      "se"
+    ],
+    "answer": "las",
+    "explanation": "“Llaves” is feminine plural, so the direct object pronoun is “las.”"
+  },
+  {
+    "level": "A2",
+    "prompt": "Mientras preparaba la cena, ___ el teléfono.",
+    "options": [
+      "sonó",
+      "sonaba",
+      "sonará",
+      "ha sonado"
+    ],
+    "answer": "sonó",
+    "explanation": "The preterite “sonó” marks the completed event that interrupted the ongoing action."
+  },
+  {
+    "level": "A2",
+    "prompt": "Estudio español ___ dos años.",
+    "options": [
+      "desde hace",
+      "hace desde",
+      "hasta",
+      "durante de"
+    ],
+    "answer": "desde hace",
+    "explanation": "“Desde hace + period of time” describes an action that began in the past and continues now."
+  },
+  {
+    "level": "A2",
+    "context": "MUSEO MUNICIPAL: cerrado los lunes. Abierto de martes a domingo, de 10:00 a 18:00.",
+    "prompt": "When can you visit the museum?",
+    "options": [
+      "Tuesday at 11:00",
+      "Monday at 12:00",
+      "Sunday at 19:00",
+      "Monday at 17:00"
+    ],
+    "answer": "Tuesday at 11:00",
+    "explanation": "The museum is open Tuesday to Sunday from 10:00 to 18:00."
+  },
+  {
+    "level": "A2",
+    "prompt": "Este regalo es ___ ti.",
+    "options": [
+      "para",
+      "por",
+      "de",
+      "con"
+    ],
+    "answer": "para",
+    "explanation": "“Para” identifies the intended recipient of something."
+  },
+  {
+    "level": "A2",
+    "prompt": "Está lloviendo; ___ llevo paraguas.",
+    "options": [
+      "por eso",
+      "porque",
+      "aunque",
+      "sino"
+    ],
+    "answer": "por eso",
+    "explanation": "“Por eso” introduces a result: it is raining, so the speaker is carrying an umbrella."
+  },
+  {
+    "level": "A2",
+    "prompt": "¿Qué ___ a hacer este fin de semana?",
+    "options": [
+      "vas",
+      "has",
+      "estás",
+      "tienes"
+    ],
+    "answer": "vas",
+    "explanation": "The near future is formed with “ir a + infinitive”: “vas a hacer.”"
+  },
+  {
+    "level": "A2",
+    "prompt": "El año pasado ___ a Sevilla por primera vez.",
+    "options": [
+      "viajé",
+      "viajaba",
+      "viajaré",
+      "viajo"
+    ],
+    "answer": "viajé",
+    "explanation": "A completed trip in a finished past period takes the preterite “viajé.”"
+  },
+  {
+    "level": "A2",
+    "prompt": "Al llegar a casa, ___ un mensaje.",
+    "options": [
+      "envíame",
+      "envías",
+      "enviabas",
+      "enviaste"
+    ],
+    "answer": "envíame",
+    "explanation": "“Envíame” is the affirmative command meaning “send me.”"
+  },
+  {
+    "level": "B1",
+    "prompt": "Si tuviera más tiempo, ___ por Sudamérica.",
+    "options": [
+      "viajaría",
+      "viajo",
+      "viajé",
+      "viajaré"
+    ],
+    "answer": "viajaría",
+    "explanation": "An unreal or hypothetical “si” clause with imperfect subjunctive takes the conditional."
+  },
+  {
+    "level": "B1",
+    "prompt": "Aunque estaba cansado, siguió ___ hasta el hotel.",
+    "options": [
+      "caminando",
+      "caminar",
+      "caminado",
+      "camina"
+    ],
+    "answer": "caminando",
+    "explanation": "“Seguir + gerund” means to continue doing something: “siguió caminando.”"
+  },
+  {
+    "level": "B1",
+    "prompt": "Llevo tres años ___ español.",
+    "options": [
+      "estudiando",
+      "estudiar",
+      "estudiado",
+      "estudio"
+    ],
+    "answer": "estudiando",
+    "explanation": "“Llevar + time + gerund” describes how long an ongoing action has lasted."
+  },
+  {
+    "level": "B1",
+    "context": "Marta dijo: «No puedo ir hoy». Más tarde, alguien explicó lo que había dicho.",
+    "prompt": "Marta dijo que no ___ ir aquel día.",
+    "options": [
+      "podía",
+      "puede",
+      "podrá",
+      "pudo"
+    ],
+    "answer": "podía",
+    "explanation": "In reported speech after a past reporting verb, “puedo” normally shifts to the imperfect “podía.”"
+  },
+  {
+    "level": "B1",
+    "context": "Pensábamos hacer la excursión el sábado, pero la previsión anuncia tormentas. El domingo el tiempo mejorará, aunque tendremos que salir una hora antes para volver antes de que anochezca.",
+    "prompt": "What will participants need to do on Sunday?",
+    "options": [
+      "Leave one hour earlier",
+      "Bring food for two days",
+      "Return after dark",
+      "Meet at a different town"
+    ],
+    "answer": "Leave one hour earlier",
+    "explanation": "The message says they will have to leave an hour earlier so they can return before nightfall."
+  },
+  {
+    "level": "B1",
+    "prompt": "In “Me di cuenta del error”, what does “me di cuenta” mean?",
+    "options": [
+      "I realised",
+      "I explained",
+      "I forgot",
+      "I complained"
+    ],
+    "answer": "I realised",
+    "explanation": "“Darse cuenta de” means “to realise” or “to become aware of.”"
+  },
+  {
+    "level": "B1",
+    "prompt": "Busco un hotel que ___ piscina y esté cerca del centro.",
+    "options": [
+      "tenga",
+      "tiene",
+      "tendrá",
+      "tuvo"
+    ],
+    "answer": "tenga",
+    "explanation": "Because the hotel is wanted but not yet identified, the relative clause takes the subjunctive “tenga.”",
+    "context": "No conozco ningún hotel adecuado todavía."
+  },
+  {
+    "level": "B1",
+    "prompt": "Cuando ___ el curso, haré un viaje a España.",
+    "options": [
+      "termine",
+      "termino",
+      "terminé",
+      "terminaba"
+    ],
+    "answer": "termine",
+    "explanation": "A future time clause introduced by “cuando” uses the present subjunctive."
+  },
+  {
+    "level": "B1",
+    "prompt": "Si mañana hace buen tiempo, ___ de excursión.",
+    "options": [
+      "iremos",
+      "iríamos",
+      "fuimos",
+      "vayamos"
+    ],
+    "answer": "iremos",
+    "explanation": "A real future condition uses present indicative in the “si” clause and future in the result."
+  },
+  {
+    "level": "B1",
+    "prompt": "No estoy acostumbrado a ___ tan temprano.",
+    "options": [
+      "levantarme",
+      "me levanto",
+      "levantado",
+      "levantándome"
+    ],
+    "answer": "levantarme",
+    "explanation": "After “acostumbrado a,” use an infinitive; the reflexive pronoun attaches to it."
+  },
+  {
+    "level": "B1",
+    "prompt": "La reserva ___ por el hotel ayer.",
+    "options": [
+      "fue cancelada",
+      "canceló",
+      "había cancelado",
+      "estaba cancelando"
+    ],
+    "answer": "fue cancelada",
+    "explanation": "The passive voice is formed with “ser + past participle”: “fue cancelada.”"
+  },
+  {
+    "level": "B1",
+    "prompt": "Este es el pueblo del ___ te hablé el otro día.",
+    "options": [
+      "que",
+      "donde",
+      "quien",
+      "cuyo"
+    ],
+    "answer": "que",
+    "explanation": "The expression is “hablar de”; after “del,” the relative pronoun for a thing is “que.”"
+  },
+  {
+    "level": "B1",
+    "prompt": "No solo es barato, ___ que también está cerca de la playa.",
+    "options": [
+      "sino",
+      "pero",
+      "aunque",
+      "porque"
+    ],
+    "answer": "sino",
+    "explanation": "The fixed structure is “no solo…, sino que también…”"
+  },
+  {
+    "level": "B1",
+    "prompt": "A pesar de ___ tarde, nos dejaron entrar.",
+    "options": [
+      "llegar",
+      "llegamos",
+      "llegado",
+      "llegaríamos"
+    ],
+    "answer": "llegar",
+    "explanation": "“A pesar de” is followed by an infinitive when the subject is understood."
+  },
+  {
+    "level": "B1",
+    "prompt": "Llevo dos meses sin ___ a Marta.",
+    "options": [
+      "ver",
+      "visto",
+      "viendo",
+      "veo"
+    ],
+    "answer": "ver",
+    "explanation": "“Llevar sin + infinitive” expresses how long something has not happened."
+  },
+  {
+    "level": "B1",
+    "context": "El hotel está bien situado y las habitaciones son cómodas. Sin embargo, por la noche había mucho ruido y el desayuno era bastante limitado.",
+    "prompt": "Which summary best matches the review?",
+    "options": [
+      "The location and rooms were good, but there were some drawbacks.",
+      "Everything about the hotel was excellent.",
+      "The hotel was quiet but very far from the centre.",
+      "The reviewer only comments on the breakfast price."
+    ],
+    "answer": "The location and rooms were good, but there were some drawbacks.",
+    "explanation": "The reviewer praises the location and rooms but criticises the noise and limited breakfast."
+  },
+  {
+    "level": "B1",
+    "prompt": "What does “Se me olvidó llamar a Ana” mean?",
+    "options": [
+      "I forgot to call Ana",
+      "Ana forgot to call me",
+      "I refused to call Ana",
+      "I remembered calling Ana"
+    ],
+    "answer": "I forgot to call Ana",
+    "explanation": "“Se me olvidó” presents forgetting as something that happened unintentionally."
+  },
+  {
+    "level": "B1",
+    "prompt": "Ojalá ___ buen tiempo mañana.",
+    "options": [
+      "haga",
+      "hace",
+      "hará",
+      "hizo"
+    ],
+    "answer": "haga",
+    "explanation": "“Ojalá” expressing a wish about the future triggers the present subjunctive."
+  },
+  {
+    "level": "B2+",
+    "prompt": "No creía que la visita ___ tanto, así que perdí el último autobús.",
+    "options": [
+      "fuera a durar",
+      "va a durar",
+      "durará",
+      "duraba"
+    ],
+    "answer": "fuera a durar",
+    "explanation": "After the past expression of disbelief “no creía que,” “fuera a durar” expresses a future event viewed from the past."
+  },
+  {
+    "level": "B2+",
+    "prompt": "Si lo hubiera sabido, no ___ a la reunión.",
+    "options": [
+      "habría ido",
+      "fui",
+      "iría",
+      "iba"
+    ],
+    "answer": "habría ido",
+    "explanation": "An unreal past condition uses the pluperfect subjunctive with the conditional perfect."
+  },
+  {
+    "level": "B2+",
+    "prompt": "Visitamos una ciudad ___ calles estaban llenas de edificios históricos.",
+    "options": [
+      "cuyas",
+      "que sus",
+      "las cuales",
+      "de que"
+    ],
+    "answer": "cuyas",
+    "explanation": "“Cuyas” is a possessive relative adjective agreeing with the feminine plural noun “calles.”"
+  },
+  {
+    "level": "B2+",
+    "prompt": "What is the closest meaning of “Por más que insistió, no lo consiguió”?",
+    "options": [
+      "Despite insisting, he did not achieve it.",
+      "Because he insisted, he achieved it.",
+      "Before insisting, he abandoned it.",
+      "He achieved it without insisting."
+    ],
+    "answer": "Despite insisting, he did not achieve it.",
+    "explanation": "“Por más que” expresses concession: even though or despite the fact that."
+  },
+  {
+    "level": "B2+",
+    "prompt": "El retraso hizo que muchos viajeros ___ su conexión.",
+    "options": [
+      "perdieran",
+      "perdieron",
+      "perderán",
+      "han perdido"
+    ],
+    "answer": "perdieran",
+    "explanation": "“Hacer que” followed by a past result takes the imperfect subjunctive: “hizo que… perdieran.”"
+  },
+  {
+    "level": "B2+",
+    "context": "La exposición reúne obras muy interesantes y está bien organizada. Aun así, las explicaciones son tan técnicas que algunos visitantes pueden perderse.",
+    "prompt": "What is the writer’s overall view of the exhibition?",
+    "options": [
+      "It is worthwhile, although some explanations are too technical.",
+      "It is badly organised and has no interesting works.",
+      "It is suitable only for children.",
+      "It is easy to understand but not worth visiting."
+    ],
+    "answer": "It is worthwhile, although some explanations are too technical.",
+    "explanation": "The writer values the works and organisation but identifies the technical explanations as a limitation."
+  },
+  {
+    "level": "B2+",
+    "prompt": "No podremos entrar a menos que ___ las entradas con antelación.",
+    "options": [
+      "hayamos comprado",
+      "hemos comprado",
+      "compraríamos",
+      "compramos"
+    ],
+    "answer": "hayamos comprado",
+    "explanation": "“A menos que” takes the subjunctive; the perfect form shows the tickets must already have been bought before entry."
+  },
+  {
+    "level": "B2+",
+    "prompt": "No es que no ___ ayudarte; es que hoy no puedo.",
+    "options": [
+      "quiera",
+      "quiero",
+      "querré",
+      "quise"
+    ],
+    "answer": "quiera",
+    "explanation": "“No es que…” rejects an explanation and normally takes the subjunctive."
+  },
+  {
+    "level": "B2+",
+    "prompt": "Ojalá ___ las entradas antes; ahora están agotadas.",
+    "options": [
+      "hubiera comprado",
+      "compraría",
+      "he comprado",
+      "compré"
+    ],
+    "answer": "hubiera comprado",
+    "explanation": "“Ojalá” with the pluperfect subjunctive expresses regret about a past action."
+  },
+  {
+    "level": "B2+",
+    "prompt": "La ruta está lejos de ___ fácil, pero las vistas merecen la pena.",
+    "options": [
+      "ser",
+      "estar",
+      "siendo",
+      "sido"
+    ],
+    "answer": "ser",
+    "explanation": "The fixed structure is “estar lejos de + infinitive”; “ser fácil” describes the nature of the route."
+  },
+  {
+    "level": "B2+",
+    "prompt": "Para cuando lleguemos, el museo ya ___.",
+    "options": [
+      "habrá cerrado",
+      "cerraría",
+      "cerró",
+      "ha cerrado"
+    ],
+    "answer": "habrá cerrado",
+    "explanation": "The future perfect describes an action that will already be complete by a future point."
+  },
+  {
+    "level": "B2+",
+    "prompt": "Por mucho que lo ___, no conseguirás convencerla.",
+    "options": [
+      "intentes",
+      "intentas",
+      "intentarás",
+      "intentaste"
+    ],
+    "answer": "intentes",
+    "explanation": "“Por mucho que” takes the subjunctive when the effort is hypothetical or irrelevant to the outcome."
+  },
+  {
+    "level": "B2+",
+    "prompt": "El viaje resultó más caro de lo que yo ___.",
+    "options": [
+      "esperaba",
+      "espere",
+      "esperaré",
+      "esperando"
+    ],
+    "answer": "esperaba",
+    "explanation": "The imperfect “esperaba” refers to the expectation the speaker had before the completed trip.",
+    "context": "Antes de viajar, pensaba que gastaría menos."
+  },
+  {
+    "level": "B2+",
+    "prompt": "What is the closest meaning of “Al fin y al cabo, estamos de vacaciones”?",
+    "options": [
+      "After all, we are on holiday.",
+      "At the end of the holiday, we will leave.",
+      "We have finally cancelled the holiday.",
+      "The holiday is almost over."
+    ],
+    "answer": "After all, we are on holiday.",
+    "explanation": "“Al fin y al cabo” means “after all” or “when all is said and done.”"
+  },
+  {
+    "level": "B2+",
+    "prompt": "What does “A duras penas consiguió terminar” mean?",
+    "options": [
+      "He managed to finish with great difficulty.",
+      "He finished much earlier than expected.",
+      "He refused to finish the task.",
+      "He finished without any effort."
+    ],
+    "answer": "He managed to finish with great difficulty.",
+    "explanation": "“A duras penas” means “with great difficulty” or “barely.”"
+  },
+  {
+    "level": "B2+",
+    "prompt": "El hotel está bien situado, ___ las habitaciones son algo pequeñas.",
+    "options": [
+      "si bien",
+      "por tanto",
+      "de ahí que",
+      "a fin de que"
+    ],
+    "answer": "si bien",
+    "explanation": "“Si bien” introduces a concession similar to “although.”"
+  },
+  {
+    "level": "B2+",
+    "context": "La agencia aseguró que el cambio de hotel sería una mejora. No obstante, el nuevo alojamiento estaba más lejos del centro y ofrecía menos servicios.",
+    "prompt": "What does the text suggest about the change of hotel?",
+    "options": [
+      "It did not live up to the agency’s promise.",
+      "It clearly improved every part of the stay.",
+      "It brought the guests closer to the centre.",
+      "It provided more facilities than before."
+    ],
+    "answer": "It did not live up to the agency’s promise.",
+    "explanation": "The agency promised an improvement, but the new hotel was less convenient and had fewer services."
+  },
+  {
+    "level": "B2+",
+    "prompt": "Después de hablarlo durante horas, dieron por ___ el problema.",
+    "options": [
+      "resuelto",
+      "resolver",
+      "resolviendo",
+      "resuelve"
+    ],
+    "answer": "resuelto",
+    "explanation": "“Dar por + past participle/adjective” means to consider something completed or settled."
+  }
+]

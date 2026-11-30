@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Newbury College Spanish and Italian CEFR-informed placement test with course recommendations." />
+  <title>Modern Languages Placement Test | Newbury College</title>
+  <link rel="stylesheet" href="css/gds-theme.css" />
+  <script src="js/question-data-fallback.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="app-header__inner">
+        <div class="app-header__brand">
+          <img class="app-header__logo" src="img/logo_dual.png" alt="Newbury College" />
+          <span id="headerTitle" class="app-header__brand-text">Spanish Placement Test</span>
+        </div>
+        <div class="app-header__meta">
+          <span class="header-badge">CEFR-informed · 24 questions from a 72-question bank</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="placement-main">
+      <section class="panel" aria-live="polite">
+        <div id="startScreen" class="screen active">
+          <div class="level-chip">A1 → B2+</div>
+          <h1 id="startTitle">Find the Spanish class that fits you best.</h1>
+          <p id="startLead" class="lead">
+            Answer 24 multiple-choice questions covering vocabulary, grammar and reading. Six questions are randomly selected from each CEFR band, so retakes use a different mix.
+          </p>
+
+          <fieldset class="language-selector">
+            <legend>Select a language</legend>
+            <div class="language-options">
+              <label class="language-option">
+                <input type="radio" name="testLanguage" value="spanish" checked />
+                <span class="language-option__content">
+                  <span class="language-option__flag-wrap">
+                    <img class="language-flag" src="img/spain.png" alt="" />
+                    <span class="language-flag-fallback" aria-hidden="true">🇪🇸</span>
+                  </span>
+                  <span>
+                    <strong>Spanish</strong>
+                    <small>Spanish course placement</small>
+                  </span>
+                </span>
+              </label>
+
+              <label class="language-option">
+                <input type="radio" name="testLanguage" value="italian" />
+                <span class="language-option__content">
+                  <span class="language-option__flag-wrap">
+                    <img class="language-flag" src="img/italy.png" alt="" />
+                    <span class="language-flag-fallback" aria-hidden="true">🇮🇹</span>
+                  </span>
+                  <span>
+                    <strong>Italian</strong>
+                    <small>Italian course placement</small>
+                  </span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="hero-grid">
+            <div class="info-card">
+              <strong>How the placement works</strong>
+              <p>
+                Questions become progressively more challenging from A1 to B2+. Recommendations are based on consistent performance across the earlier levels, so isolated higher-level answers cannot move a learner past a weaker foundation.
+              </p>
+            </div>
+            <div>
+              <label class="name-label" for="studentName">Name (optional)</label>
+              <input id="studentName" class="name-input" type="text" maxlength="60" autocomplete="name" placeholder="e.g. Alex" />
+              <button id="startBtn" class="primary-btn start-btn" type="button">Start the Spanish test</button>
+              <p id="loadStatus" class="load-status" role="status" hidden></p>
+            </div>
+          </div>
+
+          <p class="fine-print">
+            This is a practical placement aid and not an official CEFR qualification.
+          </p>
+        </div>
+
+        <div id="testScreen" class="screen">
+          <div class="test-header">
+            <div class="progress-meta">
+              <span id="progressText">Question 1 of 24</span>
+              <span id="answeredText">0 answered · 0 skipped</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0" aria-label="Test progress">
+              <div id="progressFill" class="progress-fill"></div>
+            </div>
+          </div>
+
+          <div class="question-wrap">
+            <div id="levelChip" class="level-chip">A1</div>
+            <h2 id="questionText" class="question-text"></h2>
+            <div id="contextBox" class="context" hidden></div>
+            <div id="answers" class="answers" role="radiogroup" aria-labelledby="questionText"></div>
+
+            <div class="nav-row">
+              <button id="backBtn" class="secondary-btn" type="button">Back</button>
+              <div class="nav-row__forward">
+                <button id="skipBtn" class="secondary-btn" type="button">Skip question</button>
+                <button id="nextBtn" class="primary-btn" type="button" disabled>Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="resultScreen" class="screen">
+          <div class="result-hero">
+            <div>
+              <div id="resultGreeting" class="level-chip">Placement result</div>
+              <h2 id="placementTitle" class="placement"></h2>
+              <p id="placementReason" class="lead"></p>
+              <p id="resultSummary" class="result-summary"></p>
+
+              <div class="result-action-row">
+                <a id="courseLink" class="course-link" href="#" target="_blank" rel="noopener noreferrer">View recommended course</a>
+                <button id="restartBtn" class="secondary-btn" type="button">Retake test</button>
+                <button id="printBtn" class="secondary-btn" type="button">Print result</button>
+                <button id="emailResultBtn" class="secondary-btn" type="button">Email my result</button>
+              </div>
+            </div>
+
+            <div id="scoreRing" class="score-ring">
+              <span><span id="totalScore">0/24</span><small>overall score</small></span>
+            </div>
+          </div>
+
+          <p class="result-disclaimer" role="note">
+            This test provides an indication of your current level and is not a formal qualification. After enrolment, you will have the option to move to a different level if you or your tutor feel that the class is unsuitable.
+          </p>
+
+          <h3>Level evidence</h3>
+          <div id="levelsGrid" class="levels-grid"></div>
+
+          <h3>Answer review</h3>
+          <div id="reviewList" class="review-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p id="footerText">Newbury College · Spanish CEFR placement test</p>
+    </footer>
+  </div>
+</body>
+</html>
